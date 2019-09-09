@@ -22,27 +22,28 @@ Users:
 |--|------|------|---|
 |1|	Budget |	4000|	C|
 |2|	Types of erasers?|	Magnetic |	F|
-|3| 	Mode of operation|	Portable |	O|
-|4 |	Weight?|	1kg|	C|
+|3| 	Portable?|	Yes|	O|
+|4 |	Weight?|	As light as possible|	C|
 |5|	Duration of preparation|	3 months|	C|
 |7|	Size of the board|	2*3 feet|	C |
 |8|	Indicators| 	Yes (beeps)|	F|
-|9| 	What should machine perform?|	Cleaning |	F| 
+|9| 	Easy cleaning|	Yes |	F| 
 |10|	Spaced?|	Indoor| 	O|
-|11|	Erases permanent marker?|	Yes| 	F |
+|11|	Erases permanent marker?|	No| 	F |
 |12|	User friendly|	Yes |	O |
 |13 |	Stability|	Yes |	O|
 |14|	Short time consuming| 	Yes |	O |
 |15|	Shape 	|Rectangular| 	C| 
 |16|    Safe usage| Yes| O|
-
+|17|    Manual effort needed?| No| O|
+|18|    Automatic machine?| Yes|O|
 
 |Sl.no| 	Observation from survey	|Requirements |
 |--|----|----|
 |1|Cost of the machine| 	It should not exceed 4000|
 |2|	Shape of the machine|	Rectangular |
-|3| 	Weight of the machine|	It should not exceed 1kg|
-|4|	Mode of operation|	Portable| 
+|3| 	Weight of the machine|	As light as possible|
+|4|	Portable or non-portable|	Portable| 
 |5|	Size of the board|	2*3feet|
 
 
@@ -51,46 +52,40 @@ Identify client’s objectives
 
 |Sl.No|	Objectives|
 |--|----|
-|1|	Stability| 
-|2|	Mode of operation|
-|3|	User friendly|
-|4|	Kind of machine|
-|5|	Time consuming|
-|6|     Safe usage|
+|1|	It should be stable| 
+|2|	It should be portable|
+|3|	User friendly	|
+|4|	It should consume less time|
+|5|     Safe usage|
 
 
 
-|Objectives|             Stability|  Mode of operation| User friendly| Time consuming| 
-|---|---|---|---|---|
-|Stability|           ****|1| 1|1|
-|Mode of operation|  0|****|0|0|
-|User friendly|    0|1|****|1|
-|Time consuming|   0|1|0|****|
-
+|Objectives|             Stability|  Portability| User friendly| Time consuming|safe usage|
+|---|---|---|---|---|---|
+|Stability|          ****|1|1|1|0|
+|Portability|        0|****|0|0|1|0|
+|User friendly|      0|1|****|1|0|  
+|Time consuming|     0|0|0|****|0|
+|Safe usage|         0|1|1|1|****|
 
 
 
 Objectives 
 |----|
-|Mode of operation|
-|Time consuming|
+|Machine which is portable|
+|Less Time consuming|
 |User friendly|
 |Safe and easy to use|
-|Spaced indoor|
+| It should be spaced indoor|
+|Automatic machine|
 
 Problem definition version 1.1
 
 
- Design a machine which is a portable one, that consumes low time, that is user friendly and safe and easy to use, it should be spaced indoor. 
+ Design a machine which is a portable one, that consumes low time, that is user friendly and safe and easy to use, it should be spaced indoor and should be an automatic machine. 
 
 
 Identify constraints
-|---|
-|Budget| 
-|Weight of the machine|
-|Duration of preparation|
-|Shape of the machine|
-|Size of the board|
 
 Problem definition version 1.2
 
@@ -100,16 +95,8 @@ Problem definition version 1.2
 
 
 Establish functions
-|---| 
-|Indicators| 
-|Machine performance|
-|Types of erasers|
-|Erases permanent marker|
-
-
 
 Problem definition version 1.3
 
-
-Design an automated white board that should indicate whether there is power supply, and it also beeps after the completion of work, usage of magnetic white board erasers it should dust and clean the board, and also it erases permanent marker with help of some chemicals.
+Design an automated white board that should indicate whether there is power supply, and it also beeps after the completion of work, usage of magnetic white board erasers, it should dust and clean the board.
 
