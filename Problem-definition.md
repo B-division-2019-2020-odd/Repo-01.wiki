@@ -32,11 +32,10 @@ Users:
 |11|	Erases permanent marker?|	No| 	F |
 |12|	User friendly|	Yes |	O |
 |13 |	Stability|	Yes |	O|
-|14|	Short time consuming| 	Yes |	O |
-|15|	Shape 	|Rectangular| 	C| 
-|16|    Safe usage| Yes| O|
-|17|    Manual effort needed?| No| O|
-|18|    Automatic machine?| Yes|O|
+|14|	Short time consuming| 	Yes |	O | 
+|15|    Safe usage| Yes| O|
+|16|    Manual effort needed?| No| O|
+|17|    Automatic machine?| Yes|O|
 
 |Sl.no| 	Observation from survey	|Requirements |
 |--|----|----|
@@ -90,7 +89,7 @@ Identify constraints
 Problem definition version 1.2
 
  
- Design an automated white board cleaner whose weight should not exceed 1kg, whose cost should not be more than 4000, we need 3 months for preparation, that is rectangular,and size of the board is 2*3feet.
+ Design an automated white board cleaner whose weight should not exceed 1kg, whose cost should not be more than 4000, we need 3 months for preparation,and size of the board is 2*3feet.
 
 
 
