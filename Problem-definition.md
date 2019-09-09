@@ -27,7 +27,7 @@ Users:
 |5|	Duration of preparation|	3 months|	C|
 |7|	Size of the board|	2*3 feet|	C |
 |8|	Indicators| 	Yes (beeps)|	F|
-|9| 	Easy cleaning|	Yes |	F| 
+|9| 	Accuracy in cleaning|	Yes |	F| 
 |10|	Spaced?|	Indoor| 	O|
 |11|	Erases permanent marker?|	No| 	F |
 |12|	User friendly|	Yes |	O |
@@ -97,5 +97,5 @@ Establish functions
 
 Problem definition version 1.3
 
-Design an automated white board that should indicate whether there is power supply, and it also beeps after the completion of work, usage of magnetic white board erasers, it should dust and clean the board.
+Design an automated white board that should indicate whether there is power supply, and it also beeps after the completion of work, usage of magnetic white board erasers, it should dust and clean the board and there should be accuracy in cleaning.
 
