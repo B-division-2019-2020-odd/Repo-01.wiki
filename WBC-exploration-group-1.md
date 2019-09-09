@@ -48,8 +48,7 @@ A white board cleaner machine is board cleaning device. white board consumes a l
  *As per the lit survey the information collected are of the year 2018-2019*
 ## 6.What direct solutions are available for the need statement given for you ? list all those solutions with image and brief description with proper citation? 
  
-## 7.Observe in local markets ,online market and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpfull for your project. List out at least 5 such observations for each  
- observation give a brief description with images.
+## 7.Observe in local markets ,online market and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpfull for your project. List out at least 5 such observations. For each observation give a brief description with images
  
  **local markets places**
 
