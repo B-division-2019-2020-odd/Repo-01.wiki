@@ -59,7 +59,7 @@ Identify client’s objectives
 
 
 |Objectives|             Stability|  Portability| User friendly| Time consuming|safe usage|Score|
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 |Stability|          ****|1|1|1|0|3|
 |Portability|        0|****|0|0|1|0|1|
 |User friendly|      0|1|****|1|0| 2| 
