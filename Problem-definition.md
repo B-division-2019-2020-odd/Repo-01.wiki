@@ -26,16 +26,15 @@ Users:
 |4 |	Weight?|	As light as possible|	C|
 |5|	Duration of preparation|	3 months|	C|
 |7|	Size of the board|	2*3 feet|	C |
-|8|	Indicators| 	Yes (beeps)|	F|
-|9| 	Accuracy in cleaning|	Yes |	F| 
-|10|	Spaced?|	Indoor| 	O|
-|11|	Erases permanent marker?|	No| 	F |
-|12|	User friendly|	Yes |	O |
-|13 |	Stability|	Yes |	O|
-|14|	Short time consuming| 	Yes |	O | 
-|15|    Safe usage| Yes| O|
-|16|    Manual effort needed?| No| O|
-|17|    Automatic machine?| Yes|O|
+|8|	Indicators| 	Yes (beeps)|	F| 
+|9|	Spaced?|	Indoor| 	O|
+|10|	Erases permanent marker?|	No| 	-|
+|11|	User friendly|	Yes |	O |
+|12 |	Stability|	Yes |	O|
+|13|	Short time consuming| 	Yes |	O | 
+|14|    Safe usage| Yes| O|
+|15|    Manual effort needed?| No| -|
+|16|    Automatic machine?| Yes|O|
 
 |Sl.no| 	Observation from survey	|Requirements |
 |--|----|----|
@@ -76,7 +75,7 @@ Objectives
 |User friendly|
 |Safe and easy to use|
 | It should be spaced indoor|
-|Automatic machine|
+
 
 Problem definition version 1.1
 
@@ -89,7 +88,7 @@ Identify constraints
 Problem definition version 1.2
 
  
- Design an automated white board cleaner whose weight should not exceed 1kg, whose cost should not be more than 4000, we need 3 months for preparation,and size of the board is 2*3feet.
+ Design an automated white board cleaner which is a portable one, that consumes low time, that is user friendly and safe and easy to use, it should be spaced indoor and should be an automatic machine, whose weight should not exceed 1kg, whose cost should not be more than 4000, we need 3 months for preparation,and size of the board is 2*3feet.
 
 
 
@@ -97,5 +96,6 @@ Establish functions
 
 Problem definition version 1.3
 
-Design an automated white board that should indicate whether there is power supply, and it also beeps after the completion of work, usage of magnetic white board erasers, it should dust and clean the board and there should be accuracy in cleaning.
+Design an automated white board which is a portable one, that consumes low time, that is user friendly and safe and easy to use, it should be spaced indoor and should be an automatic machine. 
+  whose weight should not exceed 1kg, whose cost should not be more than 4000, we need 3 months for preparation,and size of the board is 2*3feet, that should indicate whether there is power supply, and it also beeps after the completion of work, usage of magnetic white board erasers, it should dust and clean the board and there should be accuracy in cleaning.
 
