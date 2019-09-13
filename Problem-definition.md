@@ -23,7 +23,7 @@ Users:
 |1|	Budget |	4000|	C|
 |2|	Types of erasers?|	Magnetic |	F|
 |3| 	Portable?|	Yes|	O|
-|4 |	Weight?|	As light as possible|	C|
+|4 |	Weight?|	As light as possible|	O|
 |5|	Duration of preparation|	3 months|	C|
 |7|	Size of the board|	2*3 feet|	C |
 |8|	Indicators| 	Yes (beeps)|	F| 
@@ -88,7 +88,7 @@ Identify constraints
 Problem definition version 1.2
 
  
- Design an automated white board cleaner which is a portable one, that consumes low time, that is user friendly and safe and easy to use, it should be spaced indoor and should be an automatic machine, whose weight should not exceed 1kg, whose cost should not be more than 4000, we need 3 months for preparation,and size of the board is 2*3feet.
+ Design an automated white board cleaner which is a portable one, that consumes low time, that is user friendly and safe and easy to use, it should be spaced indoor and should be an automatic machine, whose weight should be as light as possible, whose cost should not be more than 4000, we need 3 months for preparation,and size of the board is 2*3feet.
 
 
 
@@ -97,5 +97,5 @@ Establish functions
 Problem definition version 1.3
 
 Design an automated white board which is a portable one, that consumes low time, that is user friendly and safe and easy to use, it should be spaced indoor and should be an automatic machine. 
-  whose weight should not exceed 1kg, whose cost should not be more than 4000, we need 3 months for preparation,and size of the board is 2*3feet, that should indicate whether there is power supply, and it also beeps after the completion of work, usage of magnetic white board erasers, it should dust and clean the board and there should be accuracy in cleaning.
+  whose weight should be as light as possible, whose cost should not be more than 4000, we need 3 months for preparation,and size of the board is 2*3feet, that should indicate whether there is power supply, and it also beeps after the completion of work, usage of magnetic white board erasers, it should dust and clean the board and there should be accuracy in cleaning.
 
