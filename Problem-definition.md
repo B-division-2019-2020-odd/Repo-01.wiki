@@ -21,7 +21,7 @@ Users:
 |Sl.no|	Questions|	Answer	|O/F/C|
 |--|------|------|---|
 |1|	Budget |	4000|	C|
-|2|	Types of erasers?|	Magnetic |	F|
+|2|	Types of erasers?|	Sponge |	F|
 |3| 	Portable?|	Yes|	O|
 |4 |	Weight?|	As light as possible|	O|
 |5|	Duration of preparation|	3 months|	C|
@@ -35,6 +35,8 @@ Users:
 |14|    Safe usage| Yes| O|
 |15|    Manual effort needed?| No| -|
 |16|    Automatic machine?| Yes|O|
+|17|    Liquid sprays?| Yes| F|
+
 
 |Sl.no| 	Observation from survey	|Requirements |
 |--|----|----|
