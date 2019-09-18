@@ -99,5 +99,5 @@ Establish functions
 Problem definition version 1.3
 
 Design an automated white board which is a portable one, that consumes low time, that is user friendly and safe and easy to use, it should be spaced indoor and should be an automatic machine. 
-  whose weight should be as light as possible, whose cost should not be more than 4000, we need 3 months for preparation,and size of the board is 2*3feet, that should indicate whether there is power supply, and it also beeps after the completion of work, usage of cloth that erases white board, it should dust and clean the board and there should be accuracy in cleaning.
+  whose weight should be as light as possible, whose cost should not be more than 4000, we need 3 months for preparation,and size of the board is 2*3 feet, that should indicate whether there is power supply, and it also beeps after the completion of work, usage of cloth that erases white board, it should dust and clean the board and there should be accuracy in cleaning, and here we use liquid sprayers such as iso-propyl alcohol, glass cleaners etc.
 
