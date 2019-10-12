@@ -33,8 +33,31 @@ Assign weightage for the standard objectives
 | Total | | 49 | 40 | 37 |
  
 The best concept selected is  _**Design 2**_
-***
 
+| Design No. | Objective | Score given | Justification |
+| -- | -- | -- | -- |
+| **1** | Stability | | |
+|   | Portability | | |
+| | Userfriendly | | |
+| | Time consuming | | |
+| | Safe usage | | |
+| | Cost | | |
+| **2** | Stability | 18 | Since this involves rack and pinion mechanism the chances of the system failing is very low. |
+| | Portability | | |
+| | Userfriendly | 7 | Since the pinion lies over the rack, a good lubrication is the only need & the sufficient friction is given by the weight of the system. |
+| | Time consuming | 6 | Since the mechanism involves a rack and pinion it involves only movement along one axis |
+| |Safe usage | 8 | It is safe to use as it involves rack and pinion mechanism |
+| | Cost | 10 | As it involves simple mechanism, it cost effective |
 
-
-
+| **3** | Stability | 9 | As it involves chain mechanism it more stable than the refrence design |
+| | Portability | 0 | |
+| | User friendly | 7 | It is user friendly since it is easy to operate & involoves simple mechanism |
+| | Time consuming | 6 | It is not time consuming as that of the referance design |
+| | Safe usage | 8 | It is safe to use as it has simple mechanism |
+| | Cost | 10 | It is cost effective as it involves simple moving parts & chain |
+| **4** | Stability | 18 | As it involves a mechanism similar to worm & worm mechanism it is very stable & unlikely to fail during the functioning  of the system. |
+| | Portability | | |
+| | Userfriendly | 7 | Since it is a simple mechanism it is easy to use with requirement of good lubrication. |
+| | Time consuming | 6 | A motor with good amount of torque & power should be able to do the work quickly | 
+| | safe usage | 8 | As it involves a mechanism similar to worm & worm mechanism it is very stable & unlikely to fail during the functioning  of the system |
+| | Cost | -10 | Worm or bolt should be more than 3 feet, which is very expensive |
