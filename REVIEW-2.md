@@ -6,3 +6,4 @@
 ![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/IMG-20191011-WA0090.jpg?raw=true)
 ![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/IMG20191011191241.jpg?raw=true)
 ![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/2.jpg?raw=true)
+![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/IMG20191011191258.jpg?raw=true)
