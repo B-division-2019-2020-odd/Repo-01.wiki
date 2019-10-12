@@ -48,7 +48,6 @@ The best concept selected is  _**Design 2**_
 | | Time consuming | 6 | Since the mechanism involves a rack and pinion it involves only movement along one axis |
 | |Safe usage | 8 | It is safe to use as it involves rack and pinion mechanism |
 | | Cost | 10 | As it involves simple mechanism, it cost effective |
-
 | **3** | Stability | 9 | As it involves chain mechanism it more stable than the refrence design |
 | | Portability | 0 | |
 | | User friendly | 7 | It is user friendly since it is easy to operate & involoves simple mechanism |
