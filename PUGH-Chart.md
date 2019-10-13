@@ -60,3 +60,29 @@ The best concept selected is  _**Design 2**_
 | | Time consuming | 6 | A motor with good amount of torque & power should be able to do the work quickly | 
 | | safe usage | 8 | As it involves a mechanism similar to worm & worm mechanism it is very stable & unlikely to fail during the functioning  of the system |
 | | Cost | -10 | Worm or bolt should be more than 3 feet, which is very expensive |
+
+## 5.Clustering of sub-functions in to sub syatem in glass box/fuction tree. 
+
+## 6.Indentified list of subssystems
+| sub-system |
+| -- |
+| Indicator |
+| Erasing technique |
+| Liquid sprayer |
+## 7.Funtional tree Vs Component hierarchy
+
+## 8.System interaction details table(for all the sub-systems)
+| User interface system | 
+
+
+
+
+
+
+
+
+
+
+
+
+
