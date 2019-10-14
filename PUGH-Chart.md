@@ -33,6 +33,7 @@ Assign weightage for the standard objectives
 | Total | | 49 | 40 | 37 |
  
 The best concept selected is  _**Design 2**_
+![design 2](https://raw.githubusercontent.com/B-division-2019-2020-odd/Repo-01/master/IMG20191011191258.jpg)
 
 | Design No. | Objective | Score given | Justification |
 | -- | -- | -- | -- |
@@ -61,18 +62,42 @@ The best concept selected is  _**Design 2**_
 | | safe usage | 8 | As it involves a mechanism similar to worm & worm mechanism it is very stable & unlikely to fail during the functioning  of the system |
 | | Cost | -10 | Worm or bolt should be more than 3 feet, which is very expensive |
 
-## 5.Clustering of sub-functions in to sub syatem in glass box/fuction tree. 
+## 5.Clustering of sub-functions in to sub system in glass box/fuction tree. 
+![Glass box](https://raw.githubusercontent.com/B-division-2019-2020-odd/Repo-01/master/4.png)
 
-## 6.Indentified list of subssystems
+## 6.Indentified list of sub-systems
 | sub-system |
 | -- |
 | Indicator |
 | Erasing technique |
 | Liquid sprayer |
 ## 7.Funtional tree Vs Component hierarchy
-
+![function tree](https://raw.githubusercontent.com/B-division-2019-2020-odd/Repo-01/master/Screenshot%20(4).png)
 ## 8.System interaction details table(for all the sub-systems)
-| User interface system | 
+### Indicator
+
+| Indicator |  | Erasing technique | Liquid sprayer |
+| -- | -- | -- | -- |
+|  | Material | 0 | 0 |
+|  | Data | 0 | 0 |
+|  | Energy | 0 | 0 |
+
+### Erasing technique
+
+| Erasing technique |  | Indicator | Liquid sprayer |
+| -- | -- | -- | -- |
+|  | Material | 0 | 0 |
+|  | Data | 0 | 0 |
+|  | Energy | 0 | 0 |
+
+### Liquid sprayer 
+
+|  Liquid sprayer |  | Indicator | Erasing technique |
+| -- | -- | -- | -- |
+|  | Material | 0 | 0 |
+|  | Data | 0 | 0 |
+|  | Energy | 0 | 0 |
+
 
 
 
