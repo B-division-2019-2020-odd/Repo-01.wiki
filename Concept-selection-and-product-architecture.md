@@ -81,7 +81,7 @@ The best concept selected is  _**Design 2**_
 |  | Material | 0 | 0 |
 |  | Data | 0 | 0 |
 |  | Energy | 0 | 0 |
-
+|  | Spatial | 0 | 0 |
 ### Erasing technique
 
 | Erasing technique |  | Indicator | Liquid sprayer |
@@ -89,7 +89,7 @@ The best concept selected is  _**Design 2**_
 |  | Material | 0 | 0 |
 |  | Data | 0 | 0 |
 |  | Energy | 0 | 0 |
-
+|  | Spatial | 1 | 1 |
 ### Liquid sprayer 
 
 |  Liquid sprayer |  | Indicator | Erasing technique |
@@ -97,7 +97,7 @@ The best concept selected is  _**Design 2**_
 |  | Material | 0 | 0 |
 |  | Data | 0 | 0 |
 |  | Energy | 0 | 0 |
-
+|  | Spatial | 1 | 1 |
 
 
 
