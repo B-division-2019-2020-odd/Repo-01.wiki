@@ -72,7 +72,6 @@ The best concept selected is  _**Design 2**_
 | Erasing technique |
 | Liquid sprayer |
 ## 7.Funtional tree Vs Component hierarchy
-![function tree](https://raw.githubusercontent.com/B-division-2019-2020-odd/Repo-01/master/Screenshot%20(4).png)
 ## 8.System interaction details table(for all the sub-systems)
 ### Indicator
 
