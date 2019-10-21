@@ -33,7 +33,7 @@ Assign weightage for the standard objectives
 | Total | | 49 | 40 | 37 |
  
 The best concept selected is  _**Design 2**_
-![design 2](https://raw.githubusercontent.com/B-division-2019-2020-odd/Repo-01/master/IMG20191011191258.jpg)
+![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/final.jpg?raw=true)
 
 | Design No. | Objective | Score given | Justification |
 | -- | -- | -- | -- |
