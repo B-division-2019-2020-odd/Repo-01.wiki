@@ -28,3 +28,6 @@
 
 ### dc motor
 ![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(19).png?raw=true)
+
+### subsystem 2
+![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/IMG-20191030-WA0015.jpg?raw=true)
