@@ -37,3 +37,13 @@
 
 ### CIRCUIT DIAGRAM
 ![CIRCUIT DIAGRAM ON CLEANING](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(15).png?raw=true)
+
+
+## SUBSYSTEM 2- LIQUID SPRAYER
+
+### 3D MODELLING
+
+
+
+### FLOWCHART ON LIQUID SPRAYER
+
