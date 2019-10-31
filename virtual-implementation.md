@@ -65,6 +65,25 @@
 ### CIRCUIT DIAGRAM ON INDICATORS
 
 
+![CIRCUIT ON INDICATORS](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(11).png?raw=true)
+
+
+### BILL OF MATERIALS
+
+
+
+
+
+## ASSEMBLY
+
+### 3D MODELLING
+
+
+### FLOWCHART 
+
+
+
+
 
 
 
