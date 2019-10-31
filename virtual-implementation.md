@@ -50,4 +50,15 @@
 ![FLOWCHART ON LIQUID SPRAYER](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(8).png?raw=true)
 
 
+### BILL OF MATERIALS
+
+
+
+## SUBSYSTEM 3- INDICATOR
+
+### 3D MODELLING
+
+### FLOWCHART ON INDICATORS
+
+
 
