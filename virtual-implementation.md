@@ -1,3 +1,4 @@
+
 # SUBSYSTEMS
 
 ## SUBSYSTEM 1- CLEANING MECHANISM
@@ -80,6 +81,13 @@
 
 
 ### FLOWCHART 
+
+![FLOWCHART](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(16).png?raw=true)
+
+### CIRCUIT
+
+
+
 
 
 
