@@ -103,6 +103,11 @@
 ![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(30).png?raw=true)
 
 
+### BILL OF MATERIALS
+
+![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(32).png?raw=true)
+
+
 
 
 
