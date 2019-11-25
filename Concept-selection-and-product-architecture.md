@@ -63,14 +63,16 @@ The best concept selected is  _**Design 2**_
 | | Cost | -10 | Worm or bolt should be more than 3 feet, which is very expensive |
 
 ## 5.Clustering of sub-functions in to sub system in glass box/fuction tree. 
-![Glass box](https://raw.githubusercontent.com/B-division-2019-2020-odd/Repo-01/master/4.png)
+
+
+
 
 ## 6.Indentified list of sub-systems
 | sub-system |
 | -- |
 | Indicator |
 | Erasing technique |
-| Liquid sprayer |
+
 ## 7.Funtional tree Vs Component hierarchy
 ![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(13).png?raw=true)
 ## 8.System interaction details table(for all the sub-systems)
@@ -90,14 +92,7 @@ The best concept selected is  _**Design 2**_
 |  | Data | 0 | 0 |
 |  | Energy | 0 | 0 |
 |  | Spatial | 1 | 1 |
-### Liquid sprayer 
 
-|  Liquid sprayer |  | Indicator | Erasing technique |
-| -- | -- | -- | -- |
-|  | Material | 0 | 0 |
-|  | Data | 0 | 0 |
-|  | Energy | 0 | 0 |
-|  | Spatial | 1 | 1 |
 
 
 
