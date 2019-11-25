@@ -79,7 +79,7 @@ The best concept selected is  _**Design 2**_
 ### Indicator&Erasing technique
 
 | Interactions| Erasing technique | Indications|
-| -- | -- | -- |--| 
+| -- | -- |--| 
 |  Material | 0 | 0|
 |   Data | 0 | 0|
 |   Energy | 0 | 0|
