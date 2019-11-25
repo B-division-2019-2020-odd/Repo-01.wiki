@@ -78,20 +78,20 @@ The best concept selected is  _**Design 2**_
 ## 8.System interaction details table(for all the sub-systems)
 ### Indicator
 
-| Indicator |  | Erasing technique | Liquid sprayer |
-| -- | -- | -- | -- |
-|  | Material | 0 | 0 |
-|  | Data | 0 | 0 |
-|  | Energy | 0 | 0 |
-|  | Spatial | 0 | 0 |
+| Indicator |  | Erasing technique | 
+| -- | -- | -- | 
+|  | Material | 0 | 
+|  | Data | 0 | 
+|  | Energy | 0 | 
+|  | Spatial | 0 | 
 ### Erasing technique
 
-| Erasing technique |  | Indicator | Liquid sprayer |
+| Erasing technique |  | Indicator | 
 | -- | -- | -- | -- |
-|  | Material | 0 | 0 |
-|  | Data | 0 | 0 |
-|  | Energy | 0 | 0 |
-|  | Spatial | 1 | 1 |
+|  | Material | 0 | 
+|  | Data | 0 | 
+|  | Energy | 0 | 
+|  | Spatial | 1 | 
 
 
 
