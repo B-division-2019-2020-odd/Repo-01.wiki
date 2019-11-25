@@ -76,22 +76,15 @@ The best concept selected is  _**Design 2**_
 ## 7.Funtional tree Vs Component hierarchy
 ![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(13).png?raw=true)
 ## 8.System interaction details table(for all the sub-systems)
-### Indicator
+### Indicator&Erasing technique
 
-| Indicator |  | Erasing technique | 
+| Interactions| Erasing technique | Indications|
 | -- | -- | -- | 
-|  | Material | 0 | 
-|  | Data | 0 | 
-|  | Energy | 0 | 
-|  | Spatial | 0 | 
-### Erasing technique
+|  | Material | 0 | 0|
+|  | Data | 0 | 0|
+|  | Energy | 0 | 0|
+|  | Spatial | 0 | 1|
 
-| Erasing technique |  | Indicator | 
-| -- | -- | -- | -- |
-|  | Material | 0 | 
-|  | Data | 0 | 
-|  | Energy | 0 | 
-|  | Spatial | 1 | 
 
 
 
