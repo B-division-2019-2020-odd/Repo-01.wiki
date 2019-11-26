@@ -74,6 +74,7 @@ The best concept selected is  _**Design 2**_
 | Erasing technique |
 
 ## 7.Funtional tree Vs Component hierarchy
+![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(50).png?raw=true)
 
 ## 8.System interaction details table(for all the sub-systems)
 ### Indicator&Erasing technique
