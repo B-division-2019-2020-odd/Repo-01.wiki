@@ -89,6 +89,7 @@ If dc motor gets on then pinion starts to move on rack along with duster . that 
 
 
 ### Functionality test report :  
+![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(47).png?raw=true)
 
 
 
