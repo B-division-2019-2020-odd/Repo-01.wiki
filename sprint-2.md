@@ -5,6 +5,7 @@
 
 # Fabrication plan :
 ##  Green LED 
+##  IR sensor
 
                                                                  
                                 
