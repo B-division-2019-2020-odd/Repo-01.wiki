@@ -96,7 +96,7 @@ The best concept selected is  _**Design 2**_
 
 ##INDICATOR
 |Interactions|Indicator|App controlling|
-|---|---|---|
+| --- | --- | --- |
 |Energy interaction|Yes|Yes|
 |Data interaction|Yes|Yes|
 |Material interaction|No|No|
