@@ -1,8 +1,8 @@
 |sl no|name|USN|
 |--|--|--|
-|01|deepti|01fe19bcv042|
-|02|soumya|01fe19bcv056|
-|03|nitish|01fe19bme042|
-|04|prakyath|01fe19bme038|
+|01|Deepti|01FE19BCV042|
+|02|Soumya|01FE19BCV056|
+|03|Nitish|01FE19BME042|
+|04|Prakyath|01FE19BME038|
 
 
