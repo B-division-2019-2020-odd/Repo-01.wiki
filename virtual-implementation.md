@@ -42,25 +42,24 @@
 ![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(34).png?raw=true)
 
 
-## SUBSYSTEM 2- LIQUID SPRAYER
+## SUBSYSTEM 2- APP CONTROLLING
 
 ### 3D MODELLING
 
-![3D Diagram 1](https://raw.githubusercontent.com/B-division-2019-2020-odd/Repo-01/master/Autodesk%20Inventor%20Professional%202019%2001-11-2019%2009_57_28.png)
-
-![3D Diagram 2](https://raw.githubusercontent.com/B-division-2019-2020-odd/Repo-01/master/Screenshot%2001-11-2019%2009_57_48.png)
 
 
 
 
 
-### FLOWCHART ON LIQUID SPRAYER
 
-![FLOWCHART ON LIQUID SPRAYER](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(8).png?raw=true)
+
+### FLOWCHART ON APP CONTROLLING
+
+
 
 
 ### BILL OF MATERIALS
-![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(36).png?raw=true)
+
 
 
 
