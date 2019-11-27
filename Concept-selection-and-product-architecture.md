@@ -77,15 +77,14 @@ The best concept selected is  _**Design 2**_
 ![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(58).png?raw=true)
 
 ## 8.System interaction details table(for all the sub-systems)
-### Indicator&Erasing technique
 
-| Interactions| Erasing technique | Indications|
-| -- | -- |--| 
-|  Material | 0 | 0|
-|   Data | 0 | 0|
-|   Energy | 0 | 0|
-|   Spatial | 0 | 1|
+### Material interactions: Solids, Liquids and gases that flow from one subsystem to next.
 
+### Energy interactions: Energies that must be transmitted or shielded between subsystems.
+
+### Data interactions: Signals (tactile, acoustic, electrical, visual, etc.) that must be processed from one sub system to the next.
+
+### Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems.
 
 
 
