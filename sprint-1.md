@@ -7,72 +7,72 @@
 
 ## Fabrication plan:  
 
-Foam sheet as support for duster
+### Foam sheet as support for duster
 
-Aluminium c channel as base for rack and pinion
+### Aluminium c channel as base for rack and pinion
 
-Rack and pinion
+### Rack and pinion
 
                       
 ## Interaction aspect details: 
-If dc motor gets on then pinion starts to move on rack along with duster . that cleans the 
-  board appropriately .
+### If dc motor gets on then pinion starts to move on rack along with duster . that cleans the 
+###   board appropriately .
 
 ## Program :
 
-  void setup()
+  ### void setup()
 
-                       {
+###                        {
 
-                          Pinmode(1,OUTPUT);//motor
+###                           Pinmode(1,OUTPUT);//motor
 
-                          Pinmode(2,OUTPUT);//motor
+###                           Pinmode(2,OUTPUT);//motor
 
-                          Pinmode(3,OUTPUT);//led
+###                           Pinmode(3,OUTPUT);//led
 
-                          Pinmode(4,OUTPUT);//led
+###                           Pinmode(4,OUTPUT);//led
 
-                    }
+###                     }
 
-                    Void loop()
+###                     Void loop()
 
-           {
+###            {
 
-                     Char data;
+###                      Char data;
 
-                Data= serial.read();
+###                 Data= serial.read();
 
-                If(data==’1’)
+###                 If(data==’1’)
 
-           {
+###            {
 
-               digitalWrite(1,HIGH);
+###                digitalWrite(1,HIGH);
 
-               digitalWrite(2,HIGH);
+###                digitalWrite(2,HIGH);
 
-           }
+###            }
 
-              If(data==’2’)
+###               If(data==’2’)
 
-           {
+###            {
 
-               digitalWrite(1,LOW);
+###                digitalWrite(1,LOW);
 
-               digitalWrite(2,HIGH);
+###                digitalWrite(2,HIGH);
 
-          }
+###           }
 
-             If(data==’3’)
+###              If(data==’3’)
 
-          {
+###           {
 
-               digitalWrite(1,HIGH);
+###                digitalWrite(1,HIGH);
 
-               digitalWrite(2,HIGH);
+###                digitalWrite(2,HIGH);
 
-         }
+###          }
 
-        }
+###         }
 ### ### 
 
 
@@ -86,10 +86,10 @@ If dc motor gets on then pinion starts to move on rack along with duster . that 
 
 
 
-### Sprint 1 : testing phase
+# Sprint 1 : testing phase
 
 
-### Functionality test report :  
+# Functionality test report :  
 ![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(47).png?raw=true)
 
 
