@@ -55,6 +55,8 @@
 
 ### FLOWCHART ON APP CONTROLLING
 
+![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/flow%20hart%20bluetooth.jpeg?raw=true)
+
 
 
 
