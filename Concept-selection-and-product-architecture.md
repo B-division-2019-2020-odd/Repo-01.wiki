@@ -86,7 +86,7 @@ The best concept selected is  _**Design 2**_
 
 ### Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems.
 
-##CLEANING MECHANISM
+## CLEANING MECHANISM
 
 |Interactions|Cleaning mechanism|Indicator|
 |---|---|---|
@@ -95,7 +95,7 @@ The best concept selected is  _**Design 2**_
 |Material interaction|Yes|No|
 |Spatial interaction|Yes|Yes|
 
-##INDICATOR
+## INDICATOR
 
 |Interactions|Indicator|App controlling|
 | --- | --- | --- |
@@ -104,7 +104,7 @@ The best concept selected is  _**Design 2**_
 |Material interaction|No|No|
 |Spatial interaction|No|Yes|
 
-##APP CONTRLLING
+## APP CONTRLLING
 
 |Interactions|App controlling|Cleaning mechanism|
 |---|---|---|
