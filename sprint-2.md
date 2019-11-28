@@ -4,7 +4,8 @@
 ## indication 
 
 # Fabrication plan :
-##  Green LED 
+##  Green LED
+##  Red LED 
 ##  IR sensor
 
                                                                  
