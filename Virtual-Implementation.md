@@ -106,8 +106,7 @@
 
 
 ### BILL OF MATERIALS
-
-![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(32).png?raw=true)
+![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(69).png?raw=true)
 
 
 
