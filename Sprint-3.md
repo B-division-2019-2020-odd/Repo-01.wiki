@@ -1,20 +1,20 @@
 # Sprint 3: Building  phase
 
-# Sub system name:
-# App controller
+## Sub system name:
+## App controller
 
-# Fabrication plan:
+## Fabrication plan:
   Bluetooth
   App
                   
 
-# Interaction aspect details: 
+## Interaction aspect details: 
  App consists 3 buttons- LEFT   
                          RIGHT
                          STOP
 With the help of this app, we control the movement of the duster.
 
-# Program
+## Program
  void setup()
  {
 
@@ -67,16 +67,16 @@ if(data=='3')//STOP
 
 
 
-# Built sub system image : 
+## Built sub system image : 
 
 
 
-# Sprint 3 : testing phase
+## Sprint 3 : testing phase
 
-# Functionality test report : 
+## Functionality test report : 
 
 
-# Integration test results :
+## Integration test results :
 
-#  Performance test result : 
+##  Performance test result : 
 
