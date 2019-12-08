@@ -81,20 +81,20 @@ Foam sheet as support for duster
         
                          
 
-# Built sub system image : 
+## Built sub system image : 
 ![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/sub%20sys%201.jpeg?raw=true)
 
 
 
-# Sprint 1 : testing phase
+## Sprint 1 : Testing phase
 
 
-# Functionality test report :  
+## Functionality test report :  
 ![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(47).png?raw=true)
 
 
 
-# Integration test results :
+## Integration test results :
 
 
-# Performance test result : 
+## Performance test result : 
