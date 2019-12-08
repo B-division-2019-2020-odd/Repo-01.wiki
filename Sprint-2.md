@@ -19,12 +19,10 @@
 
  void setup()
  {
+
         pinMode(4,OUTPUT);//green led
-
         pinMode(5,OUTPUT);//green led
-
         pinMode(6,OUTPUT);//red led
-
         pinMode(7,OUTPUT);//red led
 
  }
