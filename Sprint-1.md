@@ -82,8 +82,7 @@ Foam sheet as support for duster
                          
 
 # Built sub system image : 
-![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/WhatsApp%20Image%202019-11-26%20at%206.53.47%20PM.jpeg?raw=true)
-
+![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/sub%20sys%201.jpeg?raw=true)
 
 
 
