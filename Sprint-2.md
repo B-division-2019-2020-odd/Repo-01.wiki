@@ -1,10 +1,10 @@
-##Sprint 2: 
-# Building  phase
+# Sprint 2: 
+## Building  phase
 
-# Sub system name:
+## Sub system name:
  Indication 
 
-# Fabrication plan :
+## Fabrication plan :
   Green LED
   Red LED 
   IR sensor
