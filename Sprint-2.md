@@ -29,6 +29,7 @@
 
  void loop()
   {
+
    char data;
    data=Serial.read();
 if(data=='1')//LEFT
