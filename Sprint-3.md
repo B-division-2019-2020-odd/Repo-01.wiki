@@ -9,9 +9,7 @@
                   
 
 ## Interaction aspect details: 
- App consists 3 buttons- LEFT   
-                         RIGHT
-                         STOP
+ App consists 3 buttons- LEFT,RIGHT, STOP
 With the help of this app, we control the movement of the duster.
 
 ## Program
