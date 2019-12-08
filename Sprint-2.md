@@ -1,17 +1,18 @@
-# Sprint 2: Building  phase
+# Sprint 2: 
+# Building  phase
 
 # Sub system name:
-## indication 
+ Indication 
 
 # Fabrication plan :
-##  Green LED
-##  Red LED 
-##  IR sensor
+  Green LED
+  Red LED 
+  IR sensor
 
                                                                  
                                 
 # Interaction aspect details: 
-## if start button is pressed then greed LED glows and when stop button is pressed red LED glows again if duster is moving in forward direction green LED glows and if duster is moving in backward direction red LED glows
+ If start button is pressed then greed LED glows and if stop button is pressed then red LED glows and for left ang right movement of duster green LED glows.This is controlled by App.
 
 
 # Program : 
