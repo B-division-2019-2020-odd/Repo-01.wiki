@@ -69,7 +69,8 @@ if(data=='3')//STOP
 
 
 
-## Sprint 3 : testing phase
+### Sprint 3 :
+ Testing phase
 
 ## Functionality test report : 
 
