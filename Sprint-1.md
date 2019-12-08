@@ -81,7 +81,7 @@ Foam sheet as support for duster
         
                          
 
-### Built sub system image : 
+# Built sub system image : 
 ![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/WhatsApp%20Image%202019-11-26%20at%206.53.47%20PM.jpeg?raw=true)
 
 
@@ -95,7 +95,7 @@ Foam sheet as support for duster
 
 
 
-### Integration test results :
+## Integration test results :
 
 
-###  Performance test result : 
+##  Performance test result : 
