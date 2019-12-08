@@ -18,43 +18,43 @@
 # Program : 
 
  void setup()
-{
-     Pinmode(4,OUTPUT);//green led
-     Pinmode(5,OUTPUT);//green led
-     Pinmode(6,OUTPUT);//red led
-     Pinmode(7,OUTPUT);//red led
-}
+ {
+        Pinmode(4,OUTPUT);//green led
+        Pinmode(5,OUTPUT);//green led
+        Pinmode(6,OUTPUT);//red led
+        Pinmode(7,OUTPUT);//red led
+ }
 
  void loop()
-{
+  {
    char data;
    data=Serial.read();
 if(data=='1')//LEFT
-{
+   {
     
       digitalWrite(4,HIGH);//green led on
       digitalWrite(5,LOW);//green led on
       digitalWrite(6,HIGH);//red led off
       digitalWrite(7,HIGH);//red led off
-}
+   }
 
 if(data=='2')//RIGHT
-{
+   {
     
       digitalWrite(4,HIGH);//green led on
       digitalWrite(5,LOW);//green led on
       digitalWrite(6,HIGH);//red led off
       digitalWrite(7,HIGH);//red led off
-}
+   }
 
 if(data=='3')//STOP
-{
+   {
     
       digitalWrite(4,HIGH);//green led off
       digitalWrite(5,HIGH);//green led off
       digitalWrite(6,HIGH);//red led on
       digitalWrite(7,LOW);//red led on
-}
+   }
 
 
 
