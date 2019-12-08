@@ -16,6 +16,7 @@
 
 
 # Program : 
+
  void setup()
 {
      pinMode(4,OUTPUT);//green led
@@ -23,6 +24,7 @@
      pinMode(6,OUTPUT);//red led
      pinMode(7,OUTPUT);//red led
 }
+
  void loop()
 {
    char data;
@@ -35,6 +37,7 @@ if(data=='1')//LEFT
       digitalWrite(6,HIGH);//red led off
       digitalWrite(7,HIGH);//red led off
 }
+
 if(data=='2')//RIGHT
 {
     
@@ -43,6 +46,7 @@ if(data=='2')//RIGHT
       digitalWrite(6,HIGH);//red led off
       digitalWrite(7,HIGH);//red led off
 }
+
 if(data=='3')//STOP
 {
     
