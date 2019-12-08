@@ -1,7 +1,7 @@
 # Sprint 3: Building  phase
 
 ## Sub system name:
-## App controller
+ App controller
 
 ## Fabrication plan:
   Bluetooth
