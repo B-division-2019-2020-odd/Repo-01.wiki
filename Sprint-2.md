@@ -78,5 +78,9 @@ if(data=='3')//STOP
 ![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(74).png?raw=true)
 
 ## Integration test results :
+we have connected 4 LED's  directly to arduino. these are attached to edge of the board .
 
-## Performance test result : 
+
+
+## Performance test result :
+2 red led and 2 green led .green indicates movement of duster and red indicates duster is in steady position .
