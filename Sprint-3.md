@@ -76,6 +76,8 @@ if(data=='3')//STOP
 
 
 ## Integration test results :
+bluetooth module we have connected directly to arduino . which is attached backside of board.
 
 ##  Performance test result : 
+As we press left right or stop in white board cleaner app. duster moves according to it.
 
