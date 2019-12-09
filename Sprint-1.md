@@ -94,7 +94,9 @@ Foam sheet as support for duster
 
 
 
-## Integration test results :
+## Integration test results : 
+To build this sub system , firstly we have attached pinion to dc motor shaft .that pinion moves on rack . we also attached supporting frame to dc motor which holds sponge to erase board. buttom of duster we have attached wheels and we have made track to move those wheels on it . 
 
 
 ## Performance test result : 
+when we click left ,right or stop button in app which we have built the duster moves according to it. 
