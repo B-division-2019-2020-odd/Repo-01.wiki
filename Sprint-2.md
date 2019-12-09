@@ -75,6 +75,7 @@ if(data=='3')//STOP
 ## Sprint 2 : Testing phase
 
 ## Functionality test report : 
+![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(74).png?raw=true)
 
 ## Integration test results :
 
