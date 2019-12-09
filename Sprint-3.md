@@ -73,6 +73,7 @@ if(data=='3')//STOP
  Testing phase
 
 ## Functionality test report : 
+![](https://github.com/B-division-2019-2020-odd/Repo-01/blob/master/Screenshot%20(77).png?raw=true)
 
 
 ## Integration test results :
